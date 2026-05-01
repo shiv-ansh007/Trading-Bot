@@ -8,7 +8,7 @@ If you are using **Futures Demo** keys (demo mode), set the base URL to:
 
 - `https://demo-fapi.binance.com`
 
-## Features (Upgraded)
+## Features  
 
 - Clean architecture with separation of concerns:
   - `client.py`: REST + signing + request/response logging
